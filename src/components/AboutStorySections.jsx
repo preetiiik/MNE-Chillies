@@ -54,8 +54,8 @@ export function StoryCards({ type }) {
 
 export function GroupCompanies() {
   const companies = [
-    { initials: "M.N", name: "ENTERPRISES" },
-    { initials: "M.N", name: "EXPORTERS" },
+    { initials: "M.N.", name: "ENTERPRISES" },
+    { initials: "M.N.", name: "EXPORTERS" },
     { initials: "MNE", name: "SPICES" },
   ];
   return (

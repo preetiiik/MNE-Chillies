@@ -20,7 +20,7 @@ const processSteps = [
     number: "03",
     title: "Lab Testing",
     description:
-      "ASTA colour, SHU pungency, and moisture tested on every single batch.",
+      "Routine quality inspection, with laboratory testing available on request.",
   },
   {
     number: "04",

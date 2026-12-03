@@ -123,7 +123,7 @@ export default function ComparisonSection() {
       asta: "120+",
       shu: "5,000+",
       moisture: "≤ 10%",
-      heat: 4,
+      heat: 1,
       best: ["Seasoning", "Snacks"],
     },
 

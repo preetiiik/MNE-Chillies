@@ -6,7 +6,7 @@ import { FaRegSnowflake } from "react-icons/fa";
 const services = [
   {
     icon: "/images/chilli-pepper.webp",
-    title: "CMF Processing (Third-Party Service)",
+    title: "CMF Processing(Third-Party Service)",
     description:
       "Cleaning and sorting through third-party facilities.",
   },
@@ -32,7 +32,7 @@ const services = [
     icon: "/images/cooking.webp",
     title: "Quality Testing",
     description:
-      "In-house and third-party lab testing for colour, heat, and moisture.",
+      "Laboratory testing for colour, heat, and moisture is available on request.",
   },
 ];
 

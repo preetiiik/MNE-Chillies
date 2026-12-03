@@ -305,7 +305,7 @@ function FeaturedProducts({
             description:
                 "Prepared from carefully selected chillies to deliver uniform colour, flavour and texture for restaurants, food industries and spice brands.",
 
-            heat: null,
+            heat: 1,
 
             specs: [
                 "ASTA 120+",
@@ -344,12 +344,12 @@ function FeaturedProducts({
             description:
                 "Uniform crushed chilli flakes made from premium quality Whole Chilli. Widely used for pizzas, pasta, snacks and seasoning blends.",
 
-            heat: null,
+            heat: 2,
 
             specs: [
                 "ASTA 80+",
                 "SHU 30k+",
-                "H₂O ≤10%"
+                "H₂O ≤12%"
             ],
 
             uses: [

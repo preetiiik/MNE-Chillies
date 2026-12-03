@@ -13,14 +13,12 @@ export default function CapabilitiesSection() {
       id: "01",
       image: mpuImg,
       title: "Modern Processing Unit",
-      subtitle: "Precision Processing for Every Batch",
+      subtitle: "Upcoming Manufacturing Facility",
       description:
-        "Our central processing unit is a high-tech ecosystem where automated cleaning, grading and packaging lines work in harmony to ensure consistent quality across multi-ton batches.",
+        "Our manufacturing facility is upcoming. Cleaning and sorting are currently provided through third-party facilities.",
       points: [
-        "Multi-Stage Dust Extraction",
-        "Automated Color Sorting",
-        "Stainless Steel Contact Surfaces",
-        "Vacuum-Seal Packaging",
+        "Upcoming manufacturing facility",
+        "Third-party cleaning and sorting",
       ],
     },
 
@@ -30,11 +28,10 @@ export default function CapabilitiesSection() {
       title: "QA Laboratory",
       subtitle: "Analytical Rigor, Definitive Results",
       description:
-        "Equipped with sophisticated analytical instruments, our in-house laboratory monitors every batch for moisture levels, pungency (SHU), color (ASTA), and pesticide residues to meet global export standards.",
+        "Routine quality inspections assess product cleanliness and consistency. Laboratory testing for moisture, pungency (SHU), and colour (ASTA) is available on request.",
       points: [
-        "HPLC Pungency Testing",
-        "ASTA Color Analysis",
-        "Real-time Traceability Logs",
+        "Pungency and colour testing on request",
+        "Moisture analysis on request",
       ],
     },
 

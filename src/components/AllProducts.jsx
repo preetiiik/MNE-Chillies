@@ -161,7 +161,7 @@ function AllProducts() {
 
             moisture:"≤10%",
 
-            heat:4,
+            heat:1,
 
             tags:[
                 "Mild",
