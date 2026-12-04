@@ -1,6 +1,13 @@
 import { Link } from "react-router-dom";
 import { FiBox } from "react-icons/fi";
-import { FaRegSnowflake } from "react-icons/fa";
+
+function SnowflakeIcon(props) {
+  return (
+    <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+      <path d="M20 3v34M5.3 11.5l29.4 17M5.3 28.5l29.4-17M16 7l4 4 4-4M16 33l4-4 4 4M7 16.8l5.5-1.5-1.5-5.5M33 23.2l-5.5 1.5 1.5 5.5M11 30.2l1.5-5.5L7 23.2M29 9.8l-1.5 5.5 5.5 1.5" />
+    </svg>
+  );
+}
 
 
 const services = [
@@ -17,7 +24,7 @@ const services = [
       "Machine and manual sorting for uniform quality and size.",
   },
   {
-    icon: FaRegSnowflake,
+    icon: SnowflakeIcon,
     title: "Cold Storage",
     description:
       "Temperature-controlled storage helps maintain product quality throughout the year.",
@@ -48,7 +55,7 @@ export default function ServicesSection() {
               {typeof service.icon === "string" ? (
                 <img src={service.icon} alt="" className="service-icon" />
               ) : (
-                <service.icon className="service-icon" aria-hidden="true" />
+                <service.icon className="service-icon" aria-hidden="true" strokeWidth="0.8" />
               )}
 
               <h3>{service.title}</h3>
