@@ -1,11 +1,16 @@
 import "../styles/Legalpagelayout.css";
-import logo from "../assets/images/mne-logo1.png";
 
 export default function LegalPageLayout({ title, lastUpdated, children }) {
   return (
     <main className="legal-page">
       <div className="legal-inner">
-        <img className="legal-brand-logo" src={logo} alt="MNE" />
+        <div className="legal-brand-logo" aria-label="MNE Group">
+          <img src={`${import.meta.env.BASE_URL}images/mne-logo-f.png`} alt="" />
+          <span className="legal-brand-text">
+            <span className="legal-brand-title">MNE GROUP</span>
+            <span className="legal-brand-companies">M.N. ENTERPRISES | M.N. EXPORTERS | MNE SPICES</span>
+          </span>
+        </div>
         <h1 className="legal-title">{title}</h1>
         <div className="legal-divider" />
         {lastUpdated && (

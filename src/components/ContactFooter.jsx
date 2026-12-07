@@ -195,7 +195,7 @@ const ContactFooter = ({ hideCTA }) => {
 
 
             <span className="footer-label">PHONE</span>
-            <a href="tel:+919440793970" className="footer-link">+91 9440793970</a>
+            <a href="tel:+919440793970" className="footer-link">0863-2323050</a>
 
             <span className="footer-label">
               HOURS

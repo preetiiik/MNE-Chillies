@@ -51,7 +51,7 @@ function ContactEnquiry() {
               <FiPhone className="contact-icon" />
               <div>
                 <div className="contact-label">Phone</div>
-                <div className="contact-value"><a href="tel:+919440793970">+91 9440793970</a></div>
+                <div className="contact-value"><a href="tel:+919440793970">0863-2323050</a></div>
               </div>
             </div>
 

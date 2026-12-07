@@ -4,7 +4,7 @@ import LegalPageLayout from "./Legalpagelayout";
 const COMPANY = "MNE Chillies Pvt. Ltd.";
 const DOMAIN = "[yourdomain.com]"; // TODO: replace once the domain is live
 const EMAIL = "mnenterprises@live.in";
-const PHONE = "+91 9440793970";
+const PHONE = "0863-2323050";
 const ADDRESS = "M.N EXPORT HOUSE, 2/2 Arundelpet, Backside Jain Temple, Guntur - 522007, Andhra Pradesh, India";
 const LAST_UPDATED = "August 21, 2026";
 
